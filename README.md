@@ -16,13 +16,12 @@ is exceeded.
 
 ## Implementation Approaches
 - AWS Console (Manual Setup)
-- Infrastructure as Code using CloudFormation
 
 ## Folder Structure
 - `docs/` – Step-by-step explanation
-- `cloudformation/` – Infrastructure as Code template
 - `screenshots/` – Proof of console configuration
 
 ## Outcome
 An automated alerting mechanism that notifies users when AWS costs exceed
 the defined limit.
+
